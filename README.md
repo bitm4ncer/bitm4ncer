@@ -10,6 +10,13 @@ Building digital stuff at the intersection of design, code, music and art.
 
 <table>
   <tr>
+    <td width="76" valign="middle"><a href="https://bitm4ncer.github.io/dewmap/"><img src="assets/dewmap.svg" width="56" alt="dewmap"></a></td>
+    <td valign="middle">
+      <strong><a href="https://bitm4ncer.github.io/dewmap/">dewmap</a></strong> · <a href="https://github.com/bitm4ncer/dewmap">GitHub</a><br>
+      A client-side map for trains, trails and the real world: train-first public transport, hiking and biking routes, satellite basemaps and live environmental layers. No backend, no accounts, no tracking.
+    </td>
+  </tr>
+  <tr>
     <td width="76" valign="middle"><a href="https://radiodock.app"><img src="assets/radiodock.svg" width="56" alt="RadioDock"></a></td>
     <td valign="middle">
       <strong><a href="https://radiodock.app">RadioDock</a></strong> · <a href="https://github.com/bitm4ncer/radiodock.app">GitHub</a><br>
@@ -56,7 +63,6 @@ Building digital stuff at the intersection of design, code, music and art.
 ## WIP
 
 - **[Magpie](https://magpie-theme.com)** — Portfolio theme and page builder for Kirby: modular content blocks, a shared media library, and everything editable from the panel.
-- **[Biosphere One](https://github.com/bitm4ncer/biosphere_one)** — A live satellite map in the browser: Sentinel-2, night lights, daily cloud cover, and a timeline over a year of imagery. No backend.
 - **[scatalog](https://github.com/bitm4ncer/scatalog)** — Chrome extension for browsing complete label catalogs on Spotify, with related artists and the other labels they're on.
 - **[slammer.app](https://slammer.app)** — Browser-native multi-layer image editor with non-destructive effect stacks and VST-like plugins.
 - **[orbitrack](https://orbitrack.app)** — Polyrhythmic step sequencer on a circular grid, with a synth, samples and an effects chain per orbit.
