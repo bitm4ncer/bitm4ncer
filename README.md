@@ -10,24 +10,10 @@ Building digital stuff at the intersection of design, code, music and art.
 
 <table>
   <tr>
-    <td width="76" valign="middle"><a href="https://bitm4ncer.github.io/dewmap/"><img src="assets/dewmap.svg" width="56" alt="dewmap"></a></td>
-    <td valign="middle">
-      <strong><a href="https://bitm4ncer.github.io/dewmap/">dewmap</a></strong> · <a href="https://github.com/bitm4ncer/dewmap">GitHub</a><br>
-      A client-side map for trains, trails and the real world: train-first public transport, hiking and biking routes, satellite basemaps and live environmental layers. No backend, no accounts, no tracking.
-    </td>
-  </tr>
-  <tr>
     <td width="76" valign="middle"><a href="https://radiodock.app"><img src="assets/radiodock.svg" width="56" alt="RadioDock"></a></td>
     <td valign="middle">
       <strong><a href="https://radiodock.app">RadioDock</a></strong> · <a href="https://github.com/bitm4ncer/radiodock.app">GitHub</a><br>
       Internet radio wherever you are: an installable PWA, native apps for Windows, macOS and Linux, and a Chrome extension. 50,000+ stations, no account, no ads, no tracking.
-    </td>
-  </tr>
-  <tr>
-    <td width="76" valign="middle"><a href="https://bitmancer.gumroad.com/l/toolbridge-complete"><img src="assets/toolbridge.svg" width="56" alt="Toolbridge"></a></td>
-    <td valign="middle">
-      <strong><a href="https://bitmancer.gumroad.com/l/toolbridge-complete">Toolbridge</a></strong><br>
-      Standalone image editor and <a href="https://www.affinity.studio">Affinity</a> extension: pull a layer in, run it through Input, Gen AI, Field, Film Grain emulation, Glitch, Dither and Texture, and send it back. Create generative backgrounds or control Affinity entirely with your agent via a mapped MCP connection.
     </td>
   </tr>
   <tr>
@@ -38,17 +24,17 @@ Building digital stuff at the intersection of design, code, music and art.
     </td>
   </tr>
   <tr>
+    <td width="76" valign="middle"><a href="https://bitm4ncer.github.io/dewmap/"><img src="assets/dewmap.svg" width="56" alt="dewmap"></a></td>
+    <td valign="middle">
+      <strong><a href="https://bitm4ncer.github.io/dewmap/">dewmap</a></strong> · <a href="https://github.com/bitm4ncer/dewmap">GitHub</a><br>
+      A client-side map for trains, trails and the real world: train-first public transport, hiking and biking routes, satellite basemaps and live environmental layers. No backend, no accounts, no tracking.
+    </td>
+  </tr>
+  <tr>
     <td width="76" valign="middle"><a href="https://clipmark.de"><img src="assets/clipmark.svg" width="56" alt="Clipmark"></a></td>
     <td valign="middle">
       <strong><a href="https://clipmark.de">Clipmark</a></strong><br>
       Branded profile-picture generators for conferences and companies. Participants create a matching avatar in seconds, and the client never has to edit anything.
-    </td>
-  </tr>
-  <tr>
-    <td width="76" valign="middle"><a href="https://bitm4ncer.github.io/UnseenStream/"><img src="assets/unseen.png" width="56" alt="Unseen"></a></td>
-    <td valign="middle">
-      <strong><a href="https://unseen.bitmancer.net/">Unseen</a></strong> · <a href="https://github.com/bitm4ncer/UnseenStream">GitHub</a><br>
-      A feed of random YouTube videos no one has ever watched.
     </td>
   </tr>
   <tr>
